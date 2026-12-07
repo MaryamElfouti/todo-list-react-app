@@ -1,70 +1,82 @@
-# Getting Started with Create React App
+📝 To-Do List App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+📌 Description
 
-## Available Scripts
+To-Do List App est une application web développée avec React.js. Elle permet aux utilisateurs de gérer facilement leurs tâches quotidiennes grâce à une interface simple et intuitive.
 
-In the project directory, you can run:
+✨ Fonctionnalités
 
-### `npm start`
+- Ajouter une nouvelle tâche.
+- Modifier une tâche existante.
+- Supprimer une tâche.
+- Marquer une tâche comme terminée.
+- Afficher les tâches terminées.
+- Mode clair (Light Mode).
+- Mode sombre (Dark Mode).
+- Menu de profil utilisateur.
+- Sauvegarde automatique des tâches avec LocalStorage.
+- Footer avec des liens utiles.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+🛠️ Technologies utilisées
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- LocalStorage
 
-### `npm test`
+📸 Screenshots
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+1. Light Mode
 
-### `npm run build`
+![Light Mode](screenshots/light-mode.PNG)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+2. Dark Mode
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+![Dark Mode](screenshots/Dark-mode.PNG)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+3. Profile Menu
 
-### `npm run eject`
+![Profile](screenshots/profile.PNG)
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+4. Add Task
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+![Add Task](screenshots/add-task.PNG)
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+5. Completed Tasks
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+![Completed Tasks](screenshots/completed-tasks.PNG)
 
-## Learn More
+6. Edit Task
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+![Edit Task](screenshots/edit-task.PNG)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+7. Updated Task
 
-### Code Splitting
+![Task Updated](screenshots/task-updated.PNG)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+8. Footer Section
 
-### Analyzing the Bundle Size
+![Footer](screenshots/footer-section.PNG)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+⚙️ Installation et lancement
 
-### Making a Progressive Web App
+1. Cloner le projet :
+   
+   git clone URL_DU_PROJET
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+2. Accéder au dossier du projet :
+   
+   cd todo-list-react-app
 
-### Advanced Configuration
+3. Installer les dépendances :
+   
+   npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+4. Lancer l'application :
+   
+   npm start
 
-### Deployment
+👩‍💻 Auteur
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Projet réalisé dans le cadre d'un travail pratique.

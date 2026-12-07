@@ -1,38 +1,379 @@
-.App {
-  text-align: center;
+/* =========================
+   GENERAL APP
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.app {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  background: #f4f6fb;
+  color: #252b40;
+  transition: 0.3s;
+  font-family: Arial, sans-serif;
+}
+
+.app.dark {
+  background: #151827;
+  color: #f5f5f5;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  height: 75px;
+  padding: 0 7%;
+  display: flex;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  justify-content: space-between;
+  background: #ffffff;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  position: relative;
+  z-index: 20;
+}
+
+.dark .navbar {
+  background: #202438;
+}
+
+.navbar-logo h2 {
+  color: #6c63ff;
+  font-size: 25px;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.theme-button {
+  border: none;
+  background: #eeeaff;
+  padding: 10px 15px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+/* =========================
+   PROFILE MENU
+========================= */
+
+.profile-menu {
+  position: relative;
+}
+
+.profile-button {
+  width: 45px;
+  height: 45px;
+  border: 2px solid #6c63ff;
+  border-radius: 50%;
+  overflow: hidden;
+  cursor: pointer;
+  padding: 0;
+  background: white;
+}
+
+.profile-button img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-dropdown {
+  position: absolute;
+  top: 58px;
+  right: 0;
+  width: 270px;
+  padding: 18px;
+  background: white;
+  color: #252b40;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  z-index: 100;
+}
+
+.profile-info {
+  text-align: center;
+  padding: 10px;
+}
+
+.profile-info img {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #a49dff;
+}
+
+.profile-info h3 {
+  margin-top: 10px;
+  color: #6c63ff;
+}
+
+.profile-info p {
+  font-size: 13px;
+  color: #777;
+  margin-top: 5px;
+}
+
+.profile-dropdown hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 12px 0;
+}
+
+.profile-dropdown button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border: none;
+  background: transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: left;
+  color: #252b40;
+}
+
+.profile-dropdown button:hover {
+  background: #eeeaff;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.main-content {
+  width: 85%;
+  max-width: 850px;
+  margin: 60px auto;
+  flex: 1;
+}
+
+.main-content h1 {
+  text-align: center;
+  font-size: 35px;
+  color: #6c63ff;
+  margin-bottom: 10px;
+}
+
+.main-content > p {
+  text-align: center;
+  color: #777;
+  margin-bottom: 35px;
+}
+
+/* =========================
+   TASK FORM
+========================= */
+
+.task-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.task-form input {
+  flex: 1;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+  font-size: 16px;
+}
+
+.task-form input:focus {
+  border-color: #6c63ff;
+}
+
+.task-form button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  background: #6c63ff;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* =========================
+   TASK LIST
+========================= */
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.dark .task-item {
+  background: #252b40;
+}
+
+.task-item span {
+  flex: 1;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+.task-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.task-actions button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  background: #eeeaff;
+  color: #5148d8;
+}
+
+.task-actions button:last-child {
+  background: #ffe8e8;
+  color: #d33;
+}
+
+.empty-message {
+  text-align: center;
+  padding: 30px;
+  color: #888;
+}
+
+/* =========================
+   EDIT TASK
+========================= */
+
+.edit-input {
+  flex: 1;
+  min-width: 100px;
+  padding: 10px;
+  border: 2px solid #6c63ff;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+}
+
+.dark .edit-input {
+  background: #151827;
+  color: white;
+  border-color: #8b83ff;
+}
+
+/* =========================
+   DARK MODE
+========================= */
+
+.dark .task-form input {
+  background: #252b40;
+  color: white;
+  border-color: #444;
+}
+
+.dark .profile-dropdown {
+  background: #252b40;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.dark .profile-dropdown button {
+  color: white;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.dark .profile-info p {
+  color: #ccc;
+}
+
+.dark .profile-dropdown hr {
+  border-color: #444;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+  background: #202438;
+  color: white;
+  padding: 35px 7% 15px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.footer h3 {
+  color: #a49dff;
+  margin-bottom: 12px;
+}
+
+.footer p {
+  font-size: 14px;
+  color: #c5c7d2;
+  line-height: 1.8;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #41465b;
+  margin-top: 25px;
+  padding-top: 15px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 650px) {
+
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
   }
-  to {
-    transform: rotate(360deg);
+
+  .task-form {
+    flex-direction: column;
+  }
+
+  .task-item {
+    flex-wrap: wrap;
+  }
+
+  .task-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .main-content h1 {
+    font-size: 27px;
+  }
+
+  .navbar {
+    padding: 0 5%;
   }
 }
