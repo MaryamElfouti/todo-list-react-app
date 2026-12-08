@@ -66,7 +66,7 @@ https://todo-list-react-app-nine.vercel.app/
 
 1. Cloner le projet :
    
-   git clone URL_DU_PROJET
+   git clone https://github.com/MaryamElfouti/todo-list-react-app
 
 2. Accéder au dossier du projet :
    
